@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  @apply bg-white text-ink font-sans antialiased;
+}
+
+::selection {
+  @apply bg-sky/40 text-navy;
+}
+
+/* Blueprint dot grid — used only in the hero and footer */
+.dot-grid {
+  background-image: radial-gradient(rgba(127, 179, 232, 0.22) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.dot-grid-light {
+  background-image: radial-gradient(rgba(59, 100, 145, 0.14) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #3b6491;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
